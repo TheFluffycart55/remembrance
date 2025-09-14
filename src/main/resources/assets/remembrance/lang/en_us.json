@@ -1,0 +1,25 @@
+{
+  "item.remembrance.keepers_lantern": "Keeper's Lantern",
+  "item.remembrance.spirit_seeker": "Spirit Seeker",
+  "item.remembrance.helsenite_ingot": "Helsenite Ingot",
+  "item.remembrance.helsenite_upgrade_smithing_template": "Helsenite Upgrade Smithing Template",
+  "item.remembrance.echoing_whisper": "Echoing Whisper",
+  "item.remembrance.hallow_spawn_egg": "Hallow Spawn Egg",
+
+  "block.remembrance.blightstone": "Blightstone",
+  "block.remembrance.blightstone_bricks": "Blightstone Bricks",
+  "block.remembrance.blightstone_brick_stairs": "Blightstone Brick Stairs",
+  "block.remembrance.blightstone_brick_slab": "Blightstone Brick Slab",
+  "block.remembrance.blightstone_brick_wall": "Blightstone Brick Wall",
+  "block.remembrance.cracked_blightstone_bricks": "Cracked Blightstone Bricks",
+  "block.remembrance.cracked_blightstone_brick_stairs": "Cracked Blightstone Brick Stairs",
+  "block.remembrance.cracked_blightstone_brick_slab": "Cracked Blightstone Brick Slab",
+  "block.remembrance.cracked_blightstone_brick_wall": "Cracked Blightstone Brick Wall",
+  "block.remembrance.echo_fire": "Echo Fire",
+
+  "entity.remembrance.hallow": "Hallow",
+  "entity.remembrance.wisp": "Wisp",
+
+  "itemgroup.remembrance.items": "Remembrance: Items",
+  "itemgroup.remembrance.blightstone_blocks": "Remembrance: Blightstone Blocks"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "remembrance:block/cracked_blightstone_bricks",
+    "side": "remembrance:block/cracked_blightstone_bricks",
+    "top": "remembrance:block/cracked_blightstone_bricks"
+  }
+}

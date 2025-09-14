@@ -1,0 +1,31 @@
+{
+  "values": [
+    "minecraft:deepslate_coal_ore",
+    "minecraft:deepslate_copper_ore",
+    "minecraft:deepslate_iron_ore",
+    "minecraft:deepslate_gold_ore",
+    "minecraft:deepslate_redstone_ore",
+    "minecraft:deepslate_lapis_ore",
+    "minecraft:deepslate_diamond_ore",
+    "minecraft:deepslate_emerald_ore",
+    "minecraft:blackstone",
+    "minecraft:gilded_blackstone",
+    "minecraft:chiseled_polished_blackstone",
+    "minecraft:polished_blackstone",
+    "minecraft:cracked_polished_blackstone_bricks",
+    "minecraft:polished_blackstone_bricks",
+    "minecraft:deepslate",
+    "minecraft:cobbled_deepslate",
+    "minecraft:deepslate_bricks",
+    "minecraft:cracked_deepslate_bricks",
+    "minecraft:basalt",
+    "minecraft:smooth_basalt",
+    "minecraft:polished_basalt",
+    "minecraft:mycelium",
+    "minecraft:sculk",
+    "minecraft:crying_obsidian",
+    "remembrance:blightstone",
+    "remembrance:blightstone_bricks",
+    "remembrance:cracked_blightstone_bricks"
+  ]
+}

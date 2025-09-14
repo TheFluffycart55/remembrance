@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "remembrance:block/blightstone_brick_slab"
+    },
+    "type=double": {
+      "model": "remembrance:block/blightstone_bricks"
+    },
+    "type=top": {
+      "model": "remembrance:block/blightstone_brick_slab_top"
+    }
+  }
+}
